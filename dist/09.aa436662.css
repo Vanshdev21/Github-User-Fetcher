@@ -1,0 +1,207 @@
+#header-container {
+  backdrop-filter: blur(18px);
+  background: #ffffff0a;
+  border: 1px solid #ffffff1a;
+  border-radius: 28px;
+  gap: 8px;
+  padding: 26px 28px 24px;
+  display: grid;
+}
+
+.title-group {
+  flex-direction: column;
+  gap: 4px;
+  display: flex;
+}
+
+.eyebrow {
+  color: #9ca3af;
+  text-transform: uppercase;
+  letter-spacing: .18em;
+  font-size: .85rem;
+}
+
+#header-container h1 {
+  letter-spacing: -.04em;
+  margin: 0;
+  font-size: clamp(2rem, 4vw, 2.8rem);
+}
+
+#header-container p {
+  color: var(--muted);
+  max-width: 720px;
+  margin: 0;
+  line-height: 1.7;
+}
+
+#github-card {
+  backdrop-filter: blur(18px);
+  background: linear-gradient(#ffffff12, #ffffff08);
+  border: 1px solid #ffffff1a;
+  border-radius: 24px;
+  gap: 14px;
+  padding: 18px;
+  display: grid;
+  box-shadow: 0 22px 48px #00000038;
+}
+
+#img-container {
+  border-radius: 20px;
+  width: 100%;
+  overflow: hidden;
+  box-shadow: inset 0 0 0 1px #ffffff0a;
+}
+
+#img-container img {
+  aspect-ratio: 4 / 3;
+  object-fit: cover;
+  width: 100%;
+  display: block;
+}
+
+#profile-data {
+  gap: 10px;
+  display: grid;
+}
+
+#profile-data h2 {
+  margin: 0;
+  font-size: 1.4rem;
+}
+
+#profile-data p {
+  color: var(--muted);
+  margin: 0;
+  font-size: .95rem;
+  line-height: 1.6;
+}
+
+.profile-link {
+  color: #f8f8ff;
+  background: #8b5cf61f;
+  border-radius: 999px;
+  justify-content: center;
+  align-items: center;
+  width: fit-content;
+  padding: 10px 16px;
+  font-weight: 700;
+  text-decoration: none;
+  transition: transform .16s, background .16s;
+  display: inline-flex;
+}
+
+.profile-link:hover {
+  background: #8b5cf638;
+  transform: translateY(-2px);
+}
+
+#body-container {
+  gap: 28px;
+  margin-top: 28px;
+  display: grid;
+}
+
+#search-input {
+  backdrop-filter: blur(16px);
+  background: #ffffff0a;
+  border: 1px solid #ffffff1a;
+  border-radius: 20px;
+  grid-template-columns: 1fr auto;
+  align-items: center;
+  gap: 12px;
+  padding: 18px;
+  display: grid;
+}
+
+#search-input input {
+  width: 100%;
+  color: var(--text);
+  background: #ffffff14;
+  border: none;
+  border-radius: 16px;
+  padding: 16px 18px;
+  font-size: 1rem;
+}
+
+#search-input input::placeholder {
+  color: #ffffff8c;
+}
+
+#search-input button {
+  color: #fff;
+  cursor: pointer;
+  background: linear-gradient(135deg, #8b5cf6, #38bdf8);
+  border: none;
+  border-radius: 16px;
+  padding: 16px 24px;
+  font-weight: 700;
+  box-shadow: 0 16px 30px #3b82f638;
+}
+
+#github-profile-container {
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 20px;
+  display: grid;
+}
+
+@media (width <= 720px) {
+  #search-input {
+    grid-template-columns: 1fr;
+  }
+}
+
+.spinner {
+  border: 5px solid #d3d3d3;
+  border-top-color: #24292e;
+  border-radius: 50%;
+  width: 50px;
+  height: 50px;
+  margin: 50px auto;
+  animation: 1s linear infinite spin;
+}
+
+@keyframes spin {
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+:root {
+  color-scheme: dark;
+  --bg: #090b14;
+  --surface: #12182fe6;
+  --surface-strong: #ffffff14;
+  --text: #f5f7ff;
+  --muted: #a3b3d1;
+  --accent: #8b5cf6;
+  --accent-soft: #8b5cf629;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  min-height: 100vh;
+  color: var(--text);
+  background: radial-gradient(circle at 0 0, #8b5cf62e, #0000 24%), radial-gradient(circle at 100% 100%, #38bdf829, #0000 28%), linear-gradient(#05060d 0%, #0d1331 100%);
+  margin: 0;
+  font-family: Inter, system-ui, -apple-system, BlinkMacSystemFont, Segoe UI, sans-serif;
+}
+
+#root {
+  min-height: 100vh;
+}
+
+.app-shell {
+  width: min(1180px, 100%);
+  margin: 0 auto;
+  padding: 24px 18px 42px;
+}
+
+@media (width <= 640px) {
+  .app-shell {
+    padding: 18px 14px 28px;
+  }
+}
+/*# sourceMappingURL=09.aa436662.css.map */

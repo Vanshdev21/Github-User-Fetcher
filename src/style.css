@@ -1,0 +1,55 @@
+:root {
+  color-scheme: dark;
+  --bg: #090b14;
+  --surface: rgba(18, 24, 47, 0.9);
+  --surface-strong: rgba(255, 255, 255, 0.08);
+  --text: #f5f7ff;
+  --muted: #a3b3d1;
+  --accent: #8b5cf6;
+  --accent-soft: rgba(139, 92, 246, 0.16);
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  font-family:
+    Inter,
+    system-ui,
+    -apple-system,
+    BlinkMacSystemFont,
+    "Segoe UI",
+    sans-serif;
+  background:
+    radial-gradient(
+      circle at top left,
+      rgba(139, 92, 246, 0.18),
+      transparent 24%
+    ),
+    radial-gradient(
+      circle at bottom right,
+      rgba(56, 189, 248, 0.16),
+      transparent 28%
+    ),
+    linear-gradient(180deg, #05060d 0%, #0d1331 100%);
+  color: var(--text);
+}
+
+#root {
+  min-height: 100vh;
+}
+
+.app-shell {
+  width: min(1180px, 100%);
+  margin: 0 auto;
+  padding: 24px 18px 42px;
+}
+
+@media (max-width: 640px) {
+  .app-shell {
+    padding: 18px 14px 28px;
+  }
+}
